@@ -1,11 +1,14 @@
 # 🎛️ Pro Tools AudioSuite 리모컨 (아이패드 → iMac)
 
-## 실행
-```bash
-python3 ~/Downloads/protools-remote/server.py
-```
-터미널에 나오는 `http://<iMac IP>:8200` 을 아이패드 Safari로 열고 → 공유 버튼 → **홈 화면에 추가**.
-(iMac과 아이패드가 같은 Wi‑Fi여야 해요.)
+## 실행 (iMac)
+`PT리모컨 시작.command` 더블클릭 (처음엔 오른쪽 클릭 → 열기).
+터미널에 **📱 아이패드에서 열 주소**(`https://kartschaerin-droid.github.io/protools-remote/#ptr-…`)가 나오고 클립보드에 복사돼요.
+같은 Apple ID면 아이패드 Safari 주소창에 붙여넣기 → 공유 → **홈 화면에 추가**.
+
+- **인터넷 중계**: 버튼 신호가 ntfy.sh를 거쳐 iMac으로 가요. 공용 Wi‑Fi·LTE 어디서든 동작해요.
+- 주소 끝 `#ptr-…`는 iMac마다 처음 실행할 때 새로 만들어지는 비밀 채널이에요(`relay.json`, 공개 안 됨). 남에게 알려주지 마세요.
+- 채널을 바꾸고 싶으면 `relay.json`을 지우고 다시 실행하세요.
+- 같은 Wi‑Fi에서 직접 연결도 그대로 돼요: `http://<iMac IP>:8200`
 
 ## 처음 한 번: 손쉬운 사용 권한
 시스템 설정 › 개인정보 보호 및 보안 › **손쉬운 사용** 에서 서버를 띄운 앱(**터미널**)을 켜 주세요.
