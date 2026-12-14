@@ -1,0 +1,5 @@
+relay.json
+__pycache__/
+.DS_Store
+icons_screens/
+*.zip

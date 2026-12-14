@@ -1,0 +1,454 @@
+{
+ "port": 8200,
+ "app_name": "Pro Tools",
+ "process_name": "Pro Tools",
+ "site_url": "https://kartschaerin-droid.github.io/protools-remote/",
+ "_note": "menu = [메뉴바, 카테고리, 플러그인 이름]. 카테고리에 없으면 AudioSuite 전체에서 이름으로 찾음. 'RX 12 De-click' 처럼 버전이 붙어도 됨.",
+ "categories": [
+  {
+   "id": "rx-dialog",
+   "label": "RX · 대사 복원",
+   "vendor": "iZotope RX"
+  },
+  {
+   "id": "rx-fix",
+   "label": "RX · 클릭 · 험 · 치찰음",
+   "vendor": "iZotope RX"
+  },
+  {
+   "id": "w-noise",
+   "label": "Waves · 노이즈",
+   "vendor": "Waves"
+  },
+  {
+   "id": "eq",
+   "label": "EQ",
+   "vendor": "Waves"
+  },
+  {
+   "id": "dyn",
+   "label": "다이내믹스 · 디에서",
+   "vendor": "Waves"
+  },
+  {
+   "id": "verb",
+   "label": "리버브 · 공간",
+   "vendor": "Waves"
+  },
+  {
+   "id": "util",
+   "label": "레벨 · 유틸리티",
+   "vendor": "Waves / Avid"
+  }
+ ],
+ "buttons": [
+  {
+   "id": "rx-dialogue-isolate",
+   "category": "rx-dialog",
+   "label": "Dialogue Isolate",
+   "vendor": "iZotope",
+   "icon": "izotope-light.svg",
+   "menu": [
+    "AudioSuite",
+    "Noise Reduction",
+    "Dialogue Isolate"
+   ]
+  },
+  {
+   "id": "rx-spectral-denoise",
+   "category": "rx-dialog",
+   "label": "Spectral De-noise",
+   "vendor": "iZotope",
+   "icon": "izotope-light.svg",
+   "menu": [
+    "AudioSuite",
+    "Noise Reduction",
+    "Spectral De-noise"
+   ]
+  },
+  {
+   "id": "rx-voice-denoise",
+   "category": "rx-dialog",
+   "label": "Voice De-noise",
+   "vendor": "iZotope",
+   "icon": "izotope-light.svg",
+   "menu": [
+    "AudioSuite",
+    "Noise Reduction",
+    "Voice De-noise"
+   ]
+  },
+  {
+   "id": "rx-dereverb",
+   "category": "rx-dialog",
+   "label": "De-reverb",
+   "vendor": "iZotope",
+   "icon": "izotope-light.svg",
+   "menu": [
+    "AudioSuite",
+    "Noise Reduction",
+    "De-reverb"
+   ]
+  },
+  {
+   "id": "rx-dialogue-contour",
+   "category": "rx-dialog",
+   "label": "Dialogue Contour",
+   "vendor": "iZotope",
+   "icon": "izotope-light.svg",
+   "menu": [
+    "AudioSuite",
+    "Pitch Shift",
+    "Dialogue Contour"
+   ]
+  },
+  {
+   "id": "rx-breath-control",
+   "category": "rx-dialog",
+   "label": "Breath Control",
+   "vendor": "iZotope",
+   "icon": "izotope-light.svg",
+   "menu": [
+    "AudioSuite",
+    "Noise Reduction",
+    "Breath Control"
+   ]
+  },
+  {
+   "id": "rx-declick",
+   "category": "rx-fix",
+   "label": "De-click",
+   "vendor": "iZotope",
+   "icon": "izotope-light.svg",
+   "menu": [
+    "AudioSuite",
+    "Noise Reduction",
+    "De-click"
+   ]
+  },
+  {
+   "id": "rx-mouth-declick",
+   "category": "rx-fix",
+   "label": "Mouth De-click",
+   "vendor": "iZotope",
+   "icon": "izotope-light.svg",
+   "menu": [
+    "AudioSuite",
+    "Noise Reduction",
+    "Mouth De-click"
+   ]
+  },
+  {
+   "id": "rx-dehum",
+   "category": "rx-fix",
+   "label": "De-hum",
+   "vendor": "iZotope",
+   "icon": "izotope-light.svg",
+   "menu": [
+    "AudioSuite",
+    "Noise Reduction",
+    "De-hum"
+   ]
+  },
+  {
+   "id": "rx-deplosive",
+   "category": "rx-fix",
+   "label": "De-plosive",
+   "vendor": "iZotope",
+   "icon": "izotope-light.svg",
+   "menu": [
+    "AudioSuite",
+    "Noise Reduction",
+    "De-plosive"
+   ]
+  },
+  {
+   "id": "rx-deess",
+   "category": "rx-fix",
+   "label": "De-ess",
+   "vendor": "iZotope",
+   "icon": "izotope-light.svg",
+   "menu": [
+    "AudioSuite",
+    "Dynamics",
+    "De-ess"
+   ]
+  },
+  {
+   "id": "rx-declip",
+   "category": "rx-fix",
+   "label": "De-clip",
+   "vendor": "iZotope",
+   "icon": "izotope-light.svg",
+   "menu": [
+    "AudioSuite",
+    "Noise Reduction",
+    "De-clip"
+   ]
+  },
+  {
+   "id": "w-wns",
+   "category": "w-noise",
+   "label": "WNS",
+   "vendor": "Waves",
+   "icon": "waves.png",
+   "menu": [
+    "AudioSuite",
+    "Noise Reduction",
+    "WNS"
+   ]
+  },
+  {
+   "id": "w-ns1",
+   "category": "w-noise",
+   "label": "NS1",
+   "vendor": "Waves",
+   "icon": "waves.png",
+   "menu": [
+    "AudioSuite",
+    "Noise Reduction",
+    "NS1"
+   ]
+  },
+  {
+   "id": "w-clarity-vx-pro",
+   "category": "w-noise",
+   "label": "Clarity Vx Pro",
+   "vendor": "Waves",
+   "icon": "waves.png",
+   "menu": [
+    "AudioSuite",
+    "Noise Reduction",
+    "Clarity Vx Pro"
+   ]
+  },
+  {
+   "id": "w-x-noise",
+   "category": "w-noise",
+   "label": "X-Noise",
+   "vendor": "Waves",
+   "icon": "waves.png",
+   "menu": [
+    "AudioSuite",
+    "Noise Reduction",
+    "X-Noise"
+   ]
+  },
+  {
+   "id": "w-q10",
+   "category": "eq",
+   "label": "Q10",
+   "vendor": "Waves",
+   "icon": "waves.png",
+   "menu": [
+    "AudioSuite",
+    "EQ",
+    "Q10"
+   ]
+  },
+  {
+   "id": "w-req",
+   "category": "eq",
+   "label": "Renaissance EQ",
+   "vendor": "Waves",
+   "icon": "waves.png",
+   "menu": [
+    "AudioSuite",
+    "EQ",
+    "REQ"
+   ]
+  },
+  {
+   "id": "w-f6",
+   "category": "eq",
+   "label": "F6",
+   "vendor": "Waves",
+   "icon": "waves.png",
+   "menu": [
+    "AudioSuite",
+    "EQ",
+    "F6"
+   ]
+  },
+  {
+   "id": "rx-eq",
+   "category": "eq",
+   "label": "RX EQ",
+   "vendor": "iZotope",
+   "icon": "izotope-light.svg",
+   "menu": [
+    "AudioSuite",
+    "EQ",
+    "EQ"
+   ]
+  },
+  {
+   "id": "w-c4",
+   "category": "dyn",
+   "label": "C4",
+   "vendor": "Waves",
+   "icon": "waves.png",
+   "menu": [
+    "AudioSuite",
+    "Dynamics",
+    "C4"
+   ]
+  },
+  {
+   "id": "w-c6",
+   "category": "dyn",
+   "label": "C6",
+   "vendor": "Waves",
+   "icon": "waves.png",
+   "menu": [
+    "AudioSuite",
+    "Dynamics",
+    "C6"
+   ]
+  },
+  {
+   "id": "w-rcomp",
+   "category": "dyn",
+   "label": "Renaissance Comp",
+   "vendor": "Waves",
+   "icon": "waves.png",
+   "menu": [
+    "AudioSuite",
+    "Dynamics",
+    "RComp"
+   ]
+  },
+  {
+   "id": "w-rvox",
+   "category": "dyn",
+   "label": "Renaissance Vox",
+   "vendor": "Waves",
+   "icon": "waves.png",
+   "menu": [
+    "AudioSuite",
+    "Dynamics",
+    "RVox"
+   ]
+  },
+  {
+   "id": "w-deesser",
+   "category": "dyn",
+   "label": "DeEsser",
+   "vendor": "Waves",
+   "icon": "waves.png",
+   "menu": [
+    "AudioSuite",
+    "Dynamics",
+    "DeEsser"
+   ]
+  },
+  {
+   "id": "w-rdeesser",
+   "category": "dyn",
+   "label": "Renaissance DeEsser",
+   "vendor": "Waves",
+   "icon": "waves.png",
+   "menu": [
+    "AudioSuite",
+    "Dynamics",
+    "RDeEsser"
+   ]
+  },
+  {
+   "id": "w-rverb",
+   "category": "verb",
+   "label": "Renaissance Reverb",
+   "vendor": "Waves",
+   "icon": "waves.png",
+   "menu": [
+    "AudioSuite",
+    "Reverb",
+    "RVerb"
+   ]
+  },
+  {
+   "id": "w-trueverb",
+   "category": "verb",
+   "label": "TrueVerb",
+   "vendor": "Waves",
+   "icon": "waves.png",
+   "menu": [
+    "AudioSuite",
+    "Reverb",
+    "TrueVerb"
+   ]
+  },
+  {
+   "id": "w-hreverb",
+   "category": "verb",
+   "label": "H-Reverb",
+   "vendor": "Waves",
+   "icon": "waves.png",
+   "menu": [
+    "AudioSuite",
+    "Reverb",
+    "H-Reverb"
+   ]
+  },
+  {
+   "id": "w-l1",
+   "category": "util",
+   "label": "L1",
+   "vendor": "Waves",
+   "icon": "waves.png",
+   "menu": [
+    "AudioSuite",
+    "Dynamics",
+    "L1"
+   ]
+  },
+  {
+   "id": "w-l2",
+   "category": "util",
+   "label": "L2",
+   "vendor": "Waves",
+   "icon": "waves.png",
+   "menu": [
+    "AudioSuite",
+    "Dynamics",
+    "L2"
+   ]
+  },
+  {
+   "id": "gain",
+   "category": "util",
+   "label": "Gain",
+   "vendor": "Avid",
+   "icon": "",
+   "menu": [
+    "AudioSuite",
+    "Other",
+    "Gain"
+   ]
+  },
+  {
+   "id": "normalize",
+   "category": "util",
+   "label": "Normalize",
+   "vendor": "Avid",
+   "icon": "",
+   "menu": [
+    "AudioSuite",
+    "Other",
+    "Normalize"
+   ]
+  },
+  {
+   "id": "reverse",
+   "category": "util",
+   "label": "Reverse",
+   "vendor": "Avid",
+   "icon": "",
+   "menu": [
+    "AudioSuite",
+    "Other",
+    "Reverse"
+   ]
+  }
+ ]
+}
